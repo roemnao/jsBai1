@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+}
+div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 5px 30px;
+    background-color: bisque;
+}
+p{
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: large;  
+}
+button{
+    background-color: rgba(0, 0, 0, 0.849);
+    color: rgb(255, 255, 255);
+    height: 40px;
+    border: 0px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: large; 
+}
